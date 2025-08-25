@@ -1,0 +1,5 @@
+{
+  "name": "AI Crime Risk & Public Safety Platform (Pune)",
+  "description": "A prototype platform for visualizing crime data, managing police alerts, and leveraging AI for public safety insights in Pune, India. It features separate portals for the public and police personnel with role-based access.",
+  "requestFramePermissions": []
+}
